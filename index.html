@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rose — Магазин цветов</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">🌹 Rose</a>
+      <nav class="nav">
+        <a href="index.html" class="active">Главная</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="favorites.html">Избранное <span class="badge" id="favCount">0</span></a>
+        <a href="delivery.html">Доставка</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" onclick="toggleTheme()" title="Ночной режим">🌙</button>
+        <button class="icon-btn" onclick="openCart()">🛒 <span class="badge" id="cartCount">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <h1>Свежие цветы с доставкой за 60 минут</h1>
+        <p>Собираем авторские букеты из отборных роз, тюльпанов и комнатных растений каждый день.</p>
+        <a href="catalog.html" class="btn">Перейти в каталог</a>
+      </div>
+      <div class="hero-art">💐</div>
+    </section>
+
+    <section class="section">
+      <div class="section-title">
+        <h2>Хиты продаж</h2>
+        <a href="catalog.html" class="btn btn-outline">Смотреть все 24 товара</a>
+      </div>
+      <div class="grid" id="featuredGrid"></div>
+    </section>
+
+    <section class="info-grid">
+      <div class="info-box">
+        <h3>🌿 Свежесть 7 дней</h3>
+        <p>Ежедневные поставки с плантаций и правильное хранение в холодильных камерах.</p>
+      </div>
+      <div class="info-box">
+        <h3>🚗 Быстрая доставка</h3>
+        <p>Бережно доставим букет в защитной коробке и с аквабоксом прямо до двери.</p>
+      </div>
+      <div class="info-box">
+        <h3>📸 Фото до отправки</h3>
+        <p>Отправим снимок готового букета в мессенджер перед выездом курьера.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© 2026 Магазин цветов «Rose»</div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

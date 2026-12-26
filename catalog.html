@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог — Rose</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">🌹 Rose</a>
+      <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="catalog.html" class="active">Каталог</a>
+        <a href="favorites.html">Избранное <span class="badge" id="favCount">0</span></a>
+        <a href="delivery.html">Доставка</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" onclick="toggleTheme()" title="Ночной режим">🌙</button>
+        <button class="icon-btn" onclick="openCart()">🛒 <span class="badge" id="cartCount">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h1 class="section-title">Каталог цветов</h1>
+
+    <div class="controls">
+      <div class="filters">
+        <button class="filter-btn active" onclick="setCategory('Все', this)">Все</button>
+        <button class="filter-btn" onclick="setCategory('Розы', this)">Розы</button>
+        <button class="filter-btn" onclick="setCategory('Тюльпаны', this)">Тюльпаны</button>
+        <button class="filter-btn" onclick="setCategory('Букеты', this)">Букеты</button>
+        <button class="filter-btn" onclick="setCategory('Комнатные', this)">Комнатные</button>
+      </div>
+      <input type="text" id="searchInput" class="search-input" placeholder="Поиск букета..." oninput="renderCurrentPage()">
+    </div>
+
+    <div class="grid" id="catalogGrid"></div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© 2026 Магазин цветов «Rose»</div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

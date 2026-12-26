@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Доставка — Rose</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">🌹 Rose</a>
+      <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="favorites.html">Избранное <span class="badge" id="favCount">0</span></a>
+        <a href="delivery.html" class="active">Доставка</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" onclick="toggleTheme()" title="Ночной режим">🌙</button>
+        <button class="icon-btn" onclick="openCart()">🛒 <span class="badge" id="cartCount">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h1 class="section-title">Доставка и оплата</h1>
+
+    <div class="info-grid">
+      <div class="info-box">
+        <h3>Курьером по городу</h3>
+        <p>Доставка за 60–90 минут. При заказе от 400 000 сум — бесплатно, до 400 000 сум — 35 000 сум.</p>
+      </div>
+      <div class="info-box">
+        <h3>Самовывоз</h3>
+        <p>Бесплатно из нашей мастерской ежедневно с 09:00 до 22:00.</p>
+      </div>
+      <div class="info-box">
+        <h3>Открытка в подарок</h3>
+        <p>К каждому букету бесплатно добавляем фирменную открытку с вашим текстом.</p>
+      </div>
+    </div>
+
+    <form class="form-box" onsubmit="event.preventDefault(); alert('Заявка принята! Мы перезвоним вам в течение 5 минут.'); this.reset();">
+      <h3>Заказать индивидуальный букет</h3>
+      <input type="text" placeholder="Ваше имя" required>
+      <input type="tel" placeholder="Телефон" required>
+      <textarea rows="3" placeholder="Пожелания к букету или текст открытки"></textarea>
+      <button type="submit" class="btn">Отправить заявку</button>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© 2026 Магазин цветов «Rose»</div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

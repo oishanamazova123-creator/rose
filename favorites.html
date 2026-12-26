@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Избранное — Rose</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">🌹 Rose</a>
+      <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="favorites.html" class="active">Избранное <span class="badge" id="favCount">0</span></a>
+        <a href="delivery.html">Доставка</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" onclick="toggleTheme()" title="Ночной режим">🌙</button>
+        <button class="icon-btn" onclick="openCart()">🛒 <span class="badge" id="cartCount">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h1 class="section-title">Понравившиеся букеты</h1>
+    <div class="grid" id="favoritesGrid"></div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© 2026 Магазин цветов «Rose»</div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
